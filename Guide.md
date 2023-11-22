@@ -31,4 +31,4 @@ The peripheral has the following Lua functions:
 | `removeMarker` | `String markerSetId`, `String markerId` | `boolean success` | Removes the specified marker from the specified marker set. | `cart.removeMarker("test", "hotbox")` |
 
 ## Notes
-Any markers created are not persistent, so please make sure to serialize and save your markers if you need to use them again. You can simply have a startup routine read from a serialized file on the computer's disk and loop through adding any markers it finds to the map.
+Any markers created are not persistent and won't survive a server/map reboot, so please make sure to serialize and save your markers if you need to use them again. You can simply have a startup routine read from a serialized file on the computer's disk and loop through adding any markers it finds to the map.
